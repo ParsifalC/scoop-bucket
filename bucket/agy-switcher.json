@@ -1,0 +1,27 @@
+{
+    "version": "0.4.1",
+    "description": "Pure-local CLI account switcher for Google Antigravity Desktop (zero network, non-revoking add, DPAPI vault, transactional rollback)",
+    "homepage": "https://github.com/ParsifalC/agy-switcher",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/ParsifalC/agy-switcher/releases/download/v0.4.1/agy-switcher-windows-x86_64.zip",
+            "hash": "3b26ae9e54b2efebc28eb9d110005739df991e04a259dc4746920fbcb8210131",
+            "extract_dir": "agy-switcher-windows-x86_64"
+        }
+    },
+    "bin": "agy-switcher.exe",
+    "checkver": {
+        "github": "https://github.com/ParsifalC/agy-switcher"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/ParsifalC/agy-switcher/releases/download/v$version/agy-switcher-windows-x86_64.zip",
+                "hash": {
+                    "url": "$url.sha256"
+                }
+            }
+        }
+    }
+}
